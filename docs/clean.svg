@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="114" viewBox="0 0 422 114" role="img" aria-label="Terminal screenshot: fx-table-audit examples/rates-clean.csv">
+<metadata>readme-shots 0.2.0; output-sha256=ba371046c92d3f92; command=fx-table-audit examples/rates-clean.csv</metadata>
+<rect width="422" height="114" rx="10" fill="#1e1e2e" stroke="#3a3a4d"/>
+<path d="M0 38 V10 a10 10 0 0 1 10 -10 H412 a10 10 0 0 1 10 10 V38 Z" fill="#2b2b3c"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="19" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="19" r="6" fill="#27c93f"/>
+<text x="211.0" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#9aa0b5">fx-table-audit examples/rates-clean.csv</text>
+<text x="18" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" textLength="344.4" lengthAdjust="spacing"><tspan fill="#7ee787" font-weight="bold">$ </tspan><tspan fill="#d8dee9" font-weight="bold">fx-table-audit examples/rates-clean.csv</tspan></text>
+<text x="18" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="386.4" lengthAdjust="spacing"><tspan fill="#d8dee9">9 rate(s), 6 pair(s): 0 error(s), 0 warning(s)</tspan></text>
+</svg>

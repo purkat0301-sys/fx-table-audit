@@ -1,0 +1,7 @@
+6 rate(s), 4 pair(s): 4 error(s), 2 warning(s)
+  2026-11-24 / EUR/USD: error: bad-rate: row 6: rate must be a positive number
+  2026-11-23 / EUR/USD: error: duplicate: rows 1 and 5 both have this pair
+  2026-11-23 / EUR/USD: error: inverse-break: EUR/USD=1.10 and USD/EUR=0.80 multiply to 0.88 (tolerance 0.0001)
+  2026-11-23 / EUR/USD: error: triangle-break: EUR/USD is 1.10 but EUR/GBP x GBP/USD implies 1.32 (relative error 0.2000, tolerance 0.0005)
+  EUR/USD: warning: gap: 2 missing weekday(s) between 2026-11-23 and 2026-11-26: 2026-11-24, 2026-11-25
+  2026-11-26 / EUR/USD: warning: jump: rate moved from 1.11 on 2026-11-23 to 1.80 on 2026-11-26 (62.2%)

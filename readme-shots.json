@@ -1,0 +1,24 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": [
+        "fx-table-audit",
+        "examples/rates-messy.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 140,
+      "title": "fx-table-audit examples/rates-messy.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": [
+        "fx-table-audit",
+        "examples/rates-clean.csv"
+      ],
+      "expect_exit": 0,
+      "cols": 100,
+      "title": "fx-table-audit examples/rates-clean.csv"
+    }
+  ]
+}
